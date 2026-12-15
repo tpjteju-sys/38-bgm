@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>38th Batch | JNV Belagavi Boys</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: white;
+}
+
+header {
+    min-height: 90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.8)),
+    url("jnv.jpg") center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    color: #ffcc33;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px #ff9900;
+}
+
+header p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: #ffcc33;
+    color: #071426;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    background: #102b46;
+    padding: 18px;
+    text-align: center;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc33;
+}
+
+section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #ffcc33;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: #102b46;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #0006;
+    line-height: 1.9;
+}
+
+.card h3 {
+    color: #ffcc33;
+    margin-bottom: 15px;
+}
+
+.highlight {
+    color: #ffcc33;
+    font-weight: bold;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #ffcc33;
+}
+
+.quote {
+    font-size: 23px;
+    color: #ffcc33;
+    font-weight: bold;
+    margin: 20px;
+}
+
+footer {
+    background: #020b16;
+    padding: 35px;
+    text-align: center;
+    line-height: 2;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+    <h1>38th BATCH 🔥</h1>
+    <p>JAWAHAR NAVODAYA VIDYALAYA</p>
+    <p>BELAGAVI | BOYS | CLASS 8th B</p>
+    <p>Joined in Academic Year 2022–23</p>
+    <p class="highlight">WE ARE POWERFUL • WE ARE NAVODAYANS</p>
+    <a href="#about" class="btn">Explore Our Batch</a>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#school">Our School</a>
+    <a href="#memories">Memories</a>
+    <a href="#motto">Our Motto</a>
+</nav>
+
+<section id="about">
+<div class="container">
+    <h2>About Our 38th Batch</h2>
+
+    <div class="card">
+        <h3>WE ARE THE 38TH BATCH!</h3>
+        <p>
+        We are the boys of Class 8th B of Jawahar Navodaya
+        Vidyalaya, Belagavi. We joined our beautiful school
+        in the academic year 2022–23.
+        </p>
+
+        <p>
+        We are not just classmates. We are brothers,
+        friends and a powerful team. We enjoy every moment
+        of our JNV life. Our friendship, unity and memories
+        make our batch special.
+        </p>
+
+        <p class="highlight">
+        ONE BATCH • ONE FAMILY • ONE POWER!
+        </p>
+    </div>
+</div>
+</section>
+
+<section id="school">
+<div class="container">
+    <h2>Our Proud School ❤️</h2>
+
+    <div class="card">
+        <h3>Jawahar Navodaya Vidyalaya, Belagavi</h3>
+
+        <img src="jnv.jpg" alt="JNV Belagavi School"
+        style="width:100%; max-width:650px; border-radius:15px;">
+
+        <p>
+        JNV is a wonderful school which provides quality
+        education to talented students from villages.
+        It gives rural students opportunities to learn,
+        grow, discover their talents and build a bright future.
+        </p>
+
+        <p class="highlight">
+        PROUD TO BE A NAVODAYAN!
+        </p>
+    </div>
+</div>
+</section>
+
+<section id="memories">
+<div class="container">
+    <h2>Our Golden Memories 📸</h2>
+
+    <div class="gallery">
+        <img src="memory1.jpg" alt="Batch memory 1">
+        <img src="memory2.jpg" alt="Batch memory 2">
+        <img src="memory3.jpg" alt="Batch memory 3">
+        <img src="memory4.jpg" alt="Batch memory 4">
+    </div>
+
+    <p class="quote">
+    "Memories fade, but Navodayan friendship lasts forever!"
+    </p>
+</div>
+</section>
+
+<section id="motto">
+<div class="container">
+    <h2>Our Powerful Motto 🔥</h2>
+
+    <div class="card">
+        <p class="quote">WE ARE STRONG!</p>
+        <p class="quote">WE ARE UNITED!</p>
+        <p class="quote">WE ARE ENJOYING JNV LIFE!</p>
+        <p class="quote">WE ARE THE 38TH BATCH!</p>
+
+        <p>
+        Our dream is to learn, achieve great things,
+        support each other and make our future useful
+        for our families, villages and our country.
+        </p>
+    </div>
+</div>
+</section>
+
+<footer>
+    <h2>38th Batch JNV Belagavi</h2>
+    <p>Class 8th B | Joined 2022–23</p>
+    <p>Made with ❤️ by Navodayans</p>
+    <p>Once a Navodayan, Always a Navodayan!</p>
+    <p>© 2026 | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
